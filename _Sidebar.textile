@@ -1,0 +1,35 @@
+4. What is the difference between Priority and Severity?
+
+The terms Priority and Severity are used in Bug Tracking to share the importance of a bug among the team and to fix it.
+Severity: Is found in the Application point of view
+Priority- Is found in the User point of view
+Severity- (tells the seriousness/depth of the bug)
+1.	The Severity status is used to explain how badly the deviation is affecting the build.
+2.	The severity type is defined by the tester based on the written test cases and functionality.
+Example
+If an application or a web page crashes when a remote link is clicked, in this case clicking the remote link by an user is rare but the impact of application crashing is severe, so the severity is high and priority is low.
+PRIORITY- (tells which bug should rectify first)
+1.	The Priority status is set by the tester to the developer mentioning the time frame to fix a defect. If High priority is mentioned then the developer has to fix it at the earliest.
+2.	The priority status is set based on the customer requirements.
+Example
+If the company name is misspelled in the home page of a website, then the priority is high and the severity is low to fix it.
+
+Severity: Describes the bug in terms of functionality.
+Priority: Describes the bug in terms of customer.
+
+Few examples:
+High Severity and Low Priority -> Application doesn't allow customer expected configuration.
+High Severity and High Priority -> Application doesn't allow multiple user's.
+Low Severity and High Priority -> No error message to prevent wrong operation. 
+Low Severity and low Priority -> Error message is having complex meaning.
+Or
+Few examples:
+High Severity -Low priority
+Supposing, you try the wildest or the weirdest of operations in a software (say, to be released the next day) which a normal user would not do and supposing this renders a run -time error in the application,the severity would be high. The priority would be low as the operations or the steps which rendered this error by most chances will not be done by a user.
+Low Severity -High priority
+An example would be- you find a spelling mistake in the name of the website which you are testing.Say, the name is supposed to be Google and its spelled there as 'Gaogle'. Though, it doesn't affect the basic functionality of the software, it needs to be corrected before the release. Hence, the priority is high.
+High severity- High Priority
+A bug which is a show stopper. i.e., a bug due to which we are unable to proceed our testing.An example would be a run time error during the normal operation of the software,which would cause the application to quit abruptly.
+Low severity - low priority
+Cosmetic bugs
+
